@@ -1,0 +1,4 @@
+# Mantém apenas o README.md visível no repositório público e ignora todo o resto do projeto
+*
+!README.md
+!.gitignore
